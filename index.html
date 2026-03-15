@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aldo Cueva | Capital & Seguros - Asesoría Financiera Integral</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #0f172a;
+            --accent-gold: #c5a059;
+            --light-gold: #e5d5b7;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #c5a059 0%, #927438 100%);
+        }
+        .blue-gradient {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .nav-link::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: var(--accent-gold);
+            transition: width .3s;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .blog-card:hover img {
+            transform: scale(1.05);
+        }
+        .logo-ally {
+            filter: grayscale(100%);
+            opacity: 0.5;
+            transition: all 0.4s ease;
+            white-space: nowrap;
+        }
+        .logo-ally:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <!-- Encabezado / Navegación -->
+    <header class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center">
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <svg width="60" height="60" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="group-hover:scale-105 transition-transform duration-300">
+                        <path d="M60 15C60 15 25 18 20 50C15 85 60 105 60 105C60 105 105 85 100 50C95 18 60 15 60 15Z" fill="#0f172a" stroke="#c5a059" stroke-width="2"/>
+                        <path d="M40 55L60 38L80 55" stroke="#c5a059" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                        <text x="60" y="85" text-anchor="middle" fill="white" font-family="'Playfair Display', serif" font-weight="bold" font-size="34">AC</text>
+                    </svg>
+                    <div class="leading-none border-l-2 border-slate-200 pl-4 py-1">
+                        <span class="block font-bold text-xl tracking-tight text-slate-900 serif uppercase">ALDO CUEVA</span>
+                        <span class="block text-[10px] uppercase tracking-[0.3em] text-accent-gold font-semibold">Capital & Seguros</span>
+                    </div>
+                </a>
+            </div>
+            
+            <nav class="hidden lg:flex gap-8 font-medium text-xs uppercase tracking-widest">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#sobre-mi" class="nav-link">Perfil</a>
+                <a href="#servicios" class="nav-link">Portafolio</a>
+                <a href="#analisis" class="nav-link">Estudios</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contacto" class="px-5 py-2.5 gold-gradient text-white rounded-sm hover:opacity-90 transition-opacity font-bold shadow-md">Contacto</a>
+            </nav>
+
+            <button class="lg:hidden text-2xl text-slate-900" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b p-6 space-y-4 shadow-lg uppercase text-xs font-bold tracking-widest">
+            <a href="#inicio" class="block py-2">Inicio</a>
+            <a href="#sobre-mi" class="block py-2">Perfil</a>
+            <a href="#servicios" class="block py-2">Portafolio</a>
+            <a href="#analisis" class="block py-2">Estudios</a>
+            <a href="#blog" class="block py-2">Blog</a>
+            <a href="#contacto" class="block py-2 text-accent-gold">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="pt-32 pb-16 md:pt-48 md:pb-24 bg-slate-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="z-10">
+                <h2 class="text-accent-gold font-semibold tracking-widest mb-4 uppercase text-sm">Aldo Cueva Canales</h2>
+                <h1 class="serif text-5xl md:text-6xl text-slate-900 leading-tight mb-6">
+                    Gestión Estratégica de <span class="text-accent-gold underline decoration-slate-200">Riesgos</span> y Patrimonio.
+                </h1>
+                <p class="text-lg text-slate-700 font-semibold mb-4 leading-relaxed">
+                    "Primero proteger el patrimonio, luego hacerlo crecer."
+                </p>
+                <p class="text-sm text-slate-600 mb-10 max-w-lg leading-relaxed">
+                    Acompañamos a personas y empresas en la identificación, evaluación y gestión de los riesgos que rodean su patrimonio. Nuestro enfoque prioriza la protección financiera, integrando seguros, planificación patrimonial y oportunidades de inversión bajo una visión prudente y de largo plazo.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contacto" class="px-8 py-4 gold-gradient text-white font-bold rounded-sm text-center shadow-lg hover:shadow-xl transition-all uppercase text-xs tracking-widest">
+                        Agendar Consultoría
+                    </a>
+                    <button onclick="openAIModal()" class="px-8 py-4 bg-slate-900 text-white font-bold rounded-sm text-center shadow-lg hover:bg-slate-800 transition-all uppercase text-xs tracking-widest border border-slate-700 flex items-center justify-center gap-2">
+                        ✨ Asistente de Inversión IA
+                    </button>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="aspect-[4/5] bg-slate-200 rounded-sm overflow-hidden shadow-2xl relative group">
+                    <img src="https://i.postimg.cc/N0nkqT3n/Foto-Aldo-gemini.png" alt="Aldo Cueva" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-slate-900/90 to-transparent text-white">
+                        <p class="text-sm font-light italic">"La gestión de riesgos no es evitar el peligro, sino entenderlo para proteger lo que más importa."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Respaldo Estratégico -->
+    <section class="py-12 bg-white border-y border-slate-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="text-[10px] uppercase tracking-[0.4em] text-slate-400 mb-8 font-bold text-center">Respaldo Estratégico y Solidez Patrimonial</p>
+            <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-8 md:gap-x-16">
+                <div class="logo-ally text-sm font-bold text-slate-800 tracking-widest">CRECER SEGUROS</div>
+                <div class="logo-ally text-sm font-bold text-slate-800 tracking-widest">PROTECTA</div>
+                <div class="logo-ally text-sm font-bold text-slate-800 tracking-widest">RIMAC</div>
+                <div class="logo-ally text-sm font-bold text-slate-800 tracking-widest">MAPFRE</div>
+                <div class="logo-ally text-sm font-bold text-slate-800 tracking-widest">QUALITAS</div>
+                <div class="logo-ally text-sm font-bold text-slate-800 tracking-widest">AUGUSTAR</div>
+                <div class="logo-ally text-sm font-bold text-slate-800 tracking-widest uppercase">Chubb</div>
+                <div class="logo-ally text-sm font-bold text-slate-800 tracking-widest italic uppercase">Pacífico</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Perfil y Estudios -->
+    <section id="sobre-mi" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col lg:flex-row gap-20">
+                <div class="lg:w-1/2">
+                    <h2 class="text-accent-gold font-bold uppercase tracking-widest text-xs mb-4">Perfil Profesional</h2>
+                    <h3 class="serif text-3xl md:text-4xl text-slate-900 mb-6 leading-snug">Gestionar el Riesgo correctamente es el primer paso para construir patrimonio</h3>
+                    <p class="text-slate-600 leading-relaxed mb-8">
+                        Profesional especializado en gestión de Riesgos y Protección patrimonial, con experiencia en seguros, inversión inmobiliaria y análisis fundamental, identifico y mitigo los riesgos que puedan afectar el patrimonio de personas y empresas, integrando soluciones de protección y estrategias financieras prudentes orientadas a la preservación del capital y el crecimiento sostenible.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="analisis">
+                        <div class="p-6 bg-slate-50 rounded-sm border-t-2 border-accent-gold">
+                            <h4 class="font-bold text-slate-900 uppercase text-xs tracking-widest mb-3">Estudios financieros con especialización en Seguros</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Formación en finanzas aplicada a la evaluación de riesgos, planificación patrimonial y estructuración de soluciones de seguros para la protección de activos, ingresos y patrimonio familiar.
+                            </p>
+                        </div>
+                        <div class="p-6 bg-slate-50 rounded-sm border-t-2 border-slate-900">
+                            <h4 class="font-bold text-slate-900 uppercase text-xs tracking-widest mb-3">Visión Macroeconómica</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Análisis del entorno económico para anticipar riesgos financieros, orientado a fortalecer la protección patrimonial mediante estrategias de seguros y planificación financiera prudente.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 space-y-6">
+                    <div class="bg-slate-900 p-10 text-white rounded-sm relative overflow-hidden">
+                        <i class="fa-solid fa-chart-pie absolute -right-4 -bottom-4 text-8xl text-white/5"></i>
+                        <h4 class="serif text-2xl mb-4 text-accent-gold uppercase tracking-tight">Metodología de Análisis de riesgo y Patrimonio</h4>
+                        <ul class="text-sm text-slate-300 leading-relaxed space-y-3">
+                            <li class="flex gap-3"><span class="text-accent-gold font-bold">1.</span> Identificación de riesgos que pueden afectar el patrimonio.</li>
+                            <li class="flex gap-3"><span class="text-accent-gold font-bold">2.</span> Estructuración de soluciones de protección mediante seguros.</li>
+                            <li class="flex gap-3"><span class="text-accent-gold font-bold">3.</span> Evaluación de decisiones financieras bajo criterios de prudencia y largo plazo.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-accent-gold/10 p-8 border border-accent-gold/20">
+                        <h4 class="font-bold text-slate-900 uppercase text-[10px] tracking-widest mb-4">Áreas de Especialización</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white text-[10px] font-bold text-slate-700 border border-slate-200">Value Investing</span>
+                            <span class="px-3 py-1 bg-white text-[10px] font-bold text-slate-700 border border-slate-200">Real Estate Analysis</span>
+                            <span class="px-3 py-1 bg-white text-[10px] font-bold text-slate-700 border border-slate-200">Risk Management</span>
+                            <span class="px-3 py-1 bg-white text-[10px] font-bold text-slate-700 border border-slate-200">Macro Trends</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Portafolio de Servicios -->
+    <section id="servicios" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-accent-gold font-bold uppercase tracking-widest text-xs mb-4">Portafolio de Servicios</h2>
+                <h3 class="serif text-4xl">Estructura de Protección y Crecimiento</h3>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="bg-white/5 p-10 border border-white/10 card-hover relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <i class="fa-solid fa-shield-halved text-6xl"></i>
+                    </div>
+                    <h4 class="serif text-2xl mb-6 text-accent-gold">01. Gestión de Riesgos</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-8">Gestión de riesgos y protección patrimonial mediante coberturas amplias y especializadas.</p>
+                    <div class="space-y-6">
+                        <div>
+                            <h5 class="text-xs font-bold uppercase tracking-widest text-white mb-2">Vida y Salud</h5>
+                            <p class="text-[11px] text-slate-500">Protección familiar mediante seguros de vida, ahorro y salud.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-xs font-bold uppercase tracking-widest text-white mb-2">Autos y Patrimoniales</h5>
+                            <p class="text-[11px] text-slate-500">Coberturas multiriesgo para vehículos, hogar y patrimonio empresarial.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 p-10 border border-white/10 card-hover relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <i class="fa-solid fa-building-columns text-6xl"></i>
+                    </div>
+                    <h4 class="serif text-2xl mb-6 text-accent-gold">02. Inversión Inmobiliaria</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-8">Adquisición estratégica de activos tangibles con alto potencial de renta y plusvalía.</p>
+                    <div class="space-y-6">
+                        <div>
+                            <h5 class="text-xs font-bold uppercase tracking-widest text-white mb-2">Análisis de Ubicación</h5>
+                            <p class="text-[11px] text-slate-500">Identificación de zonas con mayor proyección de crecimiento.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-xs font-bold uppercase tracking-widest text-white mb-2">Gestión de Activos</h5>
+                            <p class="text-[11px] text-slate-500">Evaluación y tasación de su inmueble sin costo para iniciar su estrategia de inversión.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 p-10 border border-white/10 card-hover relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <i class="fa-solid fa-gem text-6xl"></i>
+                    </div>
+                    <h4 class="serif text-2xl mb-6 text-accent-gold">03. Inversor Independiente</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-8">Estrategias de inversión especializadas basadas en el análisis técnico y fundamental.</p>
+                    <div class="space-y-6">
+                        <div>
+                            <h5 class="text-xs font-bold uppercase tracking-widest text-white mb-2">Análisis Fundamental</h5>
+                            <p class="text-[11px] text-slate-500">Evaluación del valor intrínseco de activos y empresas.</p>
+                        </div>
+                        <div>
+                            <h5 class="text-xs font-bold uppercase tracking-widest text-white mb-2">Estrategia Macro</h5>
+                            <p class="text-[11px] text-slate-500">Aprovechamiento de tendencias globales y ciclos económicos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Blog -->
+    <section id="blog" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <h2 class="text-accent-gold font-bold uppercase tracking-widest text-xs mb-4">Análisis de Mercado</h2>
+                    <h3 class="serif text-4xl text-slate-900">Blog y Novedades</h3>
+                </div>
+                <div class="bg-white p-2 shadow-sm rounded-sm flex items-center gap-4">
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 px-4">Recibir novedades:</span>
+                    <input type="email" placeholder="Tu email" class="bg-slate-50 text-xs p-2 outline-none border-none w-40">
+                    <button class="bg-slate-900 text-white text-[10px] font-bold px-4 py-2 uppercase tracking-widest">Suscribir</button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-sm overflow-hidden shadow-sm blog-card border border-slate-100 flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1611974714024-462002ca0b71?auto=format&fit=crop&w=800&q=80" alt="Análisis" class="w-full h-full object-cover transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <span class="text-[10px] font-bold text-accent-gold uppercase tracking-widest mb-2 block">Macro • 18 Mar 2024</span>
+                        <h4 id="blog-title-1" class="serif text-xl mb-3 text-slate-900">Impacto de las tasas de la FED en el Real Estate local</h4>
+                        <p id="blog-desc-1" class="text-xs text-slate-500 mb-6 line-clamp-3">Cómo el entorno global de tasas influye directamente en el costo de financiamiento y las oportunidades de compra en Lima...</p>
+                        <div class="mt-auto flex flex-col gap-4">
+                            <div class="flex justify-between items-center">
+                                <a href="#" class="text-[10px] font-bold uppercase tracking-widest text-slate-900 hover:text-accent-gold flex items-center">Leer Análisis <i class="fa-solid fa-arrow-right ml-2"></i></a>
+                                <button onclick="summarizeBlog(1)" class="text-[10px] bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-1 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center gap-1">✨ Resumen IA</button>
+                            </div>
+                            <div id="blog-summary-1" class="hidden p-3 bg-accent-gold/10 border border-accent-gold/30 rounded-sm text-xs text-slate-700 italic"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-sm overflow-hidden shadow-sm blog-card border border-slate-100 flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="Estrategia" class="w-full h-full object-cover transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <span class="text-[10px] font-bold text-accent-gold uppercase tracking-widest mb-2 block">Value Investing • 12 Mar 2024</span>
+                        <h4 id="blog-title-2" class="serif text-xl mb-3 text-slate-900">Buscando valor en activos infravalorados</h4>
+                        <p id="blog-desc-2" class="text-xs text-slate-500 mb-6 line-clamp-3">Principios básicos para identificar activos que el mercado está ignorando pero que tienen fundamentales sólidos...</p>
+                        <div class="mt-auto flex flex-col gap-4">
+                            <div class="flex justify-between items-center">
+                                <a href="#" class="text-[10px] font-bold uppercase tracking-widest text-slate-900 hover:text-accent-gold flex items-center">Leer Análisis <i class="fa-solid fa-arrow-right ml-2"></i></a>
+                                <button onclick="summarizeBlog(2)" class="text-[10px] bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-1 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center gap-1">✨ Resumen IA</button>
+                            </div>
+                            <div id="blog-summary-2" class="hidden p-3 bg-accent-gold/10 border border-accent-gold/30 rounded-sm text-xs text-slate-700 italic"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 rounded-sm p-8 text-center flex flex-col justify-center border border-slate-800">
+                    <div class="w-12 h-12 bg-accent-gold/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa-solid fa-bullhorn text-accent-gold"></i>
+                    </div>
+                    <h4 class="serif text-xl text-white mb-4">Boletín Trimestral</h4>
+                    <p class="text-xs text-slate-400 mb-8 leading-relaxed">Descargue mi reporte exclusivo de novedades del mercado y análisis de riesgos patrimoniales.</p>
+                    <button class="py-3 px-6 border border-accent-gold text-accent-gold text-[10px] font-bold uppercase tracking-widest hover:bg-accent-gold hover:text-white transition-all">Próximamente</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-slate-50 rounded-sm overflow-hidden flex flex-col lg:flex-row border border-slate-100">
+                <div class="lg:w-1/3 blue-gradient p-12 text-white flex flex-col justify-between">
+                    <div>
+                        <h2 class="serif text-3xl mb-6">Inicie su Estrategia</h2>
+                        <p class="text-slate-400 text-sm mb-12 italic">"La planificación es el primer paso hacia la libertad financiera."</p>
+                        <div class="space-y-8">
+                            <div class="flex items-center gap-4">
+                                <i class="fa-brands fa-whatsapp text-2xl text-accent-gold"></i>
+                                <div>
+                                    <p class="text-[10px] uppercase text-slate-500 font-bold tracking-widest">WhatsApp</p>
+                                    <p class="font-bold">+51 946 181 892</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <i class="fa-solid fa-envelope text-2xl text-accent-gold"></i>
+                                <div>
+                                    <p class="text-[10px] uppercase text-slate-500 font-bold tracking-widest">Email</p>
+                                    <p class="font-bold text-sm">alcuevacanales@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-2/3 p-12">
+                    <div class="space-y-6">
+                        <h3 class="serif text-2xl text-slate-900 mb-6 border-b border-slate-100 pb-4">Solicitar Reunión</h3>
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Nombre Completo</label>
+                            <input type="text" id="nombre" placeholder="Ej. Juan Pérez" class="w-full p-4 bg-white border border-slate-200 outline-none focus:border-green-500 transition-all text-sm rounded-sm shadow-sm">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Motivo de la Consulta</label>
+                            <textarea id="motivo" rows="4" class="w-full p-4 bg-white border border-slate-200 outline-none focus:border-green-500 transition-all text-sm rounded-sm resize-none shadow-sm" placeholder="¿En qué podemos ayudarte?"></textarea>
+                        </div>
+                        <button onclick="enviarWhatsApp()" class="w-full py-4 bg-green-500 text-white font-bold uppercase text-[10px] tracking-[0.3em] rounded-sm shadow-lg hover:bg-green-600 hover:translate-y-[-2px] transition-all flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> Enviar por WhatsApp
+                        </button>
+                        <p id="respuesta" class="hidden text-center text-xs font-bold mt-4 uppercase tracking-widest transition-all"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-100 py-12">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-slate-900 rounded-full flex items-center justify-center text-[10px] text-accent-gold font-bold">AC</div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-900">Aldo Cueva | Capital & Seguros</span>
+            </div>
+            <p class="text-[10px] uppercase tracking-widest text-slate-400">&copy; 2024 Lima, Perú. Análisis y Estrategia Financiera.</p>
+            <div class="flex gap-4 text-slate-400">
+                <a href="#" class="hover:text-accent-gold"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-accent-gold"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating -->
+    <a href="https://wa.me/51946181892?" target="_blank" class="fixed bottom-8 right-8 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center text-2xl shadow-2xl hover:scale-110 transition-transform z-50">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Modal IA -->
+    <div id="ai-modal" class="hidden fixed inset-0 z-[60] bg-slate-900/60 backdrop-blur-sm flex items-center justify-center px-4">
+        <div class="bg-white rounded-sm shadow-2xl w-full max-w-lg overflow-hidden border border-slate-200 flex flex-col">
+            <div class="blue-gradient p-6 flex justify-between items-center text-white">
+                <h3 class="serif text-2xl flex items-center gap-2">✨ Asistente de Inversión IA</h3>
+                <button onclick="closeAIModal()" class="text-white/70 hover:text-white transition-colors text-xl"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="p-6">
+                <textarea id="ai-user-input" rows="4" class="w-full p-4 bg-slate-50 border border-slate-200 outline-none focus:border-accent-gold transition-all text-sm rounded-sm resize-none mb-4" placeholder="Ej: Tengo ahorros en el banco..."></textarea>
+                <button id="ai-submit-btn" onclick="analyzeProfile()" class="w-full py-4 bg-slate-900 text-white font-bold uppercase text-[10px] tracking-[0.3em] rounded-sm hover:bg-slate-800 transition-all">✨ Analizar mi perfil</button>
+                <div id="ai-loading" class="hidden mt-6 text-center">
+                    <i class="fa-solid fa-circle-notch fa-spin text-accent-gold text-2xl mb-2"></i>
+                </div>
+                <div id="ai-response-container" class="hidden mt-6 p-5 bg-slate-50 border-l-4 border-accent-gold rounded-r-sm">
+                    <div id="ai-response-text" class="text-sm text-slate-700 leading-relaxed"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script>
+function enviarWhatsApp() {
+    const nombre = document.getElementById('nombre').value.trim();
+    const motivo = document.getElementById('motivo').value.trim();
+    const telefono = "51946181892";
+    const respuesta = document.getElementById('respuesta');
+    if (nombre === "" || motivo === "") return;
+    const mensaje = "Hola! Mi nombre es " + encodeURIComponent(nombre) + ". Solicito una reunión por: " + encodeURIComponent(motivo);
+    window.open("https://wa.me/" + telefono + "?text=" + mensaje, '_blank');
+}
+
+const apiKey = ""; 
+const MODEL_NAME = "gemini-2.5-flash-preview-09-2025";
+const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${apiKey}`;
+
+async function fetchGeminiWithRetry(prompt, systemInstruction) {
+    const payload = {
+        contents: [{ parts: [{ text: prompt }] }],
+        systemInstruction: { parts: [{ text: systemInstruction }] }
+    };
+    try {
+        const response = await fetch(API_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+        const data = await response.json();
+        return data.candidates?.[0]?.content?.parts?.[0]?.text || "Error.";
+    } catch (e) { return "Error de conexión."; }
+}
+
+function openAIModal() { document.getElementById('ai-modal').classList.remove('hidden'); }
+function closeAIModal() { document.getElementById('ai-modal').classList.add('hidden'); }
+
+async function analyzeProfile() {
+    const input = document.getElementById('ai-user-input').value;
+    const loading = document.getElementById('ai-loading');
+    const container = document.getElementById('ai-response-container');
+    const responseText = document.getElementById('ai-response-text');
+    
+    loading.classList.remove('hidden');
+    container.classList.add('hidden');
+    
+    const res = await fetchGeminiWithRetry(input, "Eres asesor de Aldo Cueva. Responde profesionalmente.");
+    responseText.innerHTML = res.replace(/\n/g, '<br>');
+    loading.classList.add('hidden');
+    container.classList.remove('hidden');
+}
+
+async function summarizeBlog(id) {
+    const title = document.getElementById(`blog-title-${id}`).innerText;
+    const container = document.getElementById(`blog-summary-${id}`);
+    container.innerHTML = "<strong>✨ Resumen IA:</strong> Analizando tendencia...";
+    container.classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
